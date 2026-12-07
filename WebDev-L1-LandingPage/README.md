@@ -45,7 +45,3 @@ WebDev-L1-LandingPage/
 ## Note
 
 Elvis Bakery is a fictional concept website created for learning and demonstration purposes. Contact details and ordering links are placeholders and are not intended for real orders.
-
-## Author
-
-Miracle Colours
