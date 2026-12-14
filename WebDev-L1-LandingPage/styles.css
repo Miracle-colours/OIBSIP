@@ -1,4 +1,4 @@
-/* General styles */
+/* GENERAL STYLES */
 * {
   margin: 0;
   padding: 0;
@@ -15,7 +15,7 @@ body {
   color: #51382d;
 }
 
-/* Navigation */
+/* NAVIGATION */
 .header {
   width: 100%;
   padding: 14px 7%;
@@ -429,7 +429,6 @@ body {
 }
 
 /* CONTACT SECTION */
-
 .contact {
   padding: 100px 7%;
   background-color: #51382d;
@@ -475,7 +474,6 @@ body {
 }
 
 /* FOOTER */
-
 .footer {
   background-color: #3b2922;
   color: #f8efe3;

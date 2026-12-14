@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <!-- Google Fonts -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@300;400;500;700&display=swap"
+    />
+    <!--My css link  -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <a href="#hero" class="logo">Elvis_Colours.dev</a>
+      <ul class="nav-links">
+        <li><a href="#about">about</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-bg-text">PORTFOLIO</div>
+
+      <!-- Introduction -->
+      <div class="hero-intro">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1>
+          Elvis
+          <span>Colours.</span>
+        </h1>
+
+        <p class="hero-role">CS Student | Certified Frontend Developer</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">See My Work ↓</a>
+          <a href="#contact" class="btn-secondary">Say Hello ↗</a>
+        </div>
+      </div>
+
+      <!-- Profile Image -->
+      <div class="hero-image">
+        <img src="images/Profile.png" alt="Portrait of Elvis Colours" />
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="section-heading">
+        <p>002 — ABOUT ME</p>
+        <h2>A little about me.</h2>
+      </div>
+
+      <div class="about-content">
+        <p>
+          I'm a Computer Science student and certified Frontend Developer,
+          passionate about building beautiful and functional web experiences. I
+          enjoy bringing ideas to life through hands-on projects, exploring new
+          technologies and continuously improving my skills. I'm currently
+          strengthening my frontend development skills while exploring UI/UX
+          design and discovering new ways to create meaningful digital
+          experiences.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <p class="section-eyebrow">003 — Skills</p>
+      <h2 class="section-title">What I Know.</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-top">
+            <span class="skill-icon">📄</span>
+            <span class="sk-badge solid">Solid</span>
+          </div>
+          <h3>HTML5</h3>
+          <p class="skill-category">Markup</p>
+          <p class="skill-description">
+            Semantic elements, forms and accessibility.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <span class="skill-icon">🎨</span>
+            <span class="sk-badge solid">Solid</span>
+          </div>
+          <h3>CSS</h3>
+          <p class="skill-category">Styling</p>
+          <p class="skill-description">
+            Flexbox, grid, animations and responsive design.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <span class="skill-icon">⚡</span>
+            <span class="sk-badge learning">Learning</span>
+          </div>
+          <h3>JavaScript</h3>
+          <p class="skill-category">Scripting</p>
+          <p class="skill-description">
+            DOM manipulation, events and Fetch API.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <span class="skill-icon">🖥</span>
+            <span class="sk-badge tool">Tool</span>
+          </div>
+          <h3>VS Code</h3>
+          <p class="skill-category">Code Editor</p>
+          <p class="skill-description">
+            Extensions, shortcuts and live preview.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <span class="skill-icon">🌿</span>
+            <span class="sk-badge learning">Learning</span>
+          </div>
+          <h3>Git</h3>
+          <p class="skill-category">Version Control</p>
+          <p class="skill-description">Branches, commits and pull requests.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+
+    <section id="projects" class="section">
+      <p class="section-eyebrow reveal">004 — Projects</p>
+      <h2 class="section-title reveal">What I've built.</h2>
+
+      <div class="projects-layout">
+        <!-- Featured Project -->
+        <div class="proj-card span2 reveal">
+          <div class="proj-content">
+            <p class="proj-number">// 01 — Featured · Team Project</p>
+
+            <h3 class="proj-title">Quiza — AI Quiz App</h3>
+
+            <p class="proj-desc">
+              An AI-powered quiz application that helps users generate quizzes
+              from study materials. I worked on the frontend and worked on
+              component testing using Vitest and Testing Library.
+            </p>
+
+            <div class="proj-tags">
+              <span class="ptag">React</span>
+              <span class="ptag">JavaScript</span>
+              <span class="ptag">Supabase</span>
+              <span class="ptag">Vitest</span>
+            </div>
+
+            <div class="proj-links">
+              <a
+                href="https://quiza-ai.vercel.app/"
+                class="proj-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >↗ Live Demo</a
+              >
+
+              <a
+                href="https://github.com/jayo14/quiza"
+                class="proj-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >⌥ GitHub</a
+              >
+            </div>
+          </div>
+
+          <div class="proj-visual">
+            <svg width="100" height="80" viewBox="0 0 100 80" fill="none">
+              <rect
+                x="6"
+                y="6"
+                width="88"
+                height="68"
+                rx="5"
+                stroke="#B88945"
+                stroke-width="1.2"
+                opacity="0.7"
+              />
+              <rect
+                x="14"
+                y="16"
+                width="40"
+                height="5"
+                rx="2"
+                fill="#B88945"
+                opacity="0.8"
+              />
+              <rect
+                x="14"
+                y="27"
+                width="72"
+                height="5"
+                rx="2"
+                fill="#5A1728"
+                opacity="0.9"
+              />
+              <rect
+                x="14"
+                y="38"
+                width="60"
+                height="5"
+                rx="2"
+                fill="#B88945"
+                opacity="0.5"
+              />
+              <rect
+                x="14"
+                y="49"
+                width="72"
+                height="5"
+                rx="2"
+                fill="#5A1728"
+                opacity="0.6"
+              />
+              <rect
+                x="14"
+                y="60"
+                width="24"
+                height="9"
+                rx="3"
+                fill="#B88945"
+                opacity="0.9"
+              />
+              <line
+                x1="6"
+                y1="14"
+                x2="94"
+                y2="14"
+                stroke="#B88945"
+                stroke-width="1"
+                opacity="0.5"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Project 02 -->
+        <div class="proj-card reveal">
+          <p class="proj-number">// 02 — Team Project</p>
+
+          <h3 class="proj-title">Solar System Explorer</h3>
+
+          <p class="proj-desc">
+            A collaborative React web application that explores the solar system
+            through planetary information and a comparison table. I contributed
+            to the Hero section, Data Table, Contact Form and Footer, working
+            with the team through Git and GitHub.
+          </p>
+
+          <div class="proj-tags">
+            <span class="ptag">React</span>
+            <span class="ptag">JavaScript</span>
+            <span class="ptag">CSS</span>
+            <span class="ptag">Git</span>
+            <span class="ptag">GitHub</span>
+          </div>
+
+          <div class="proj-links">
+            <a
+              href="https://group-5-jkms.vercel.app/"
+              class="proj-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >↗ Live Demo</a
+            >
+
+            <a
+              href="https://github.com/Miracle-colours/Group-5"
+              class="proj-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >⌥ GitHub</a
+            >
+          </div>
+        </div>
+
+        <!-- Project 03 -->
+
+        <div class="proj-card reveal">
+          <p class="proj-number">// 03 — Landing Page</p>
+
+          <h3 class="proj-title">Elvis Bakery</h3>
+
+          <p class="proj-desc">
+            A bakery website designed to showcase products, introduce the
+            business and provide contact and ordering information. Built with
+            HTML and CSS as part of the OIBSIP Level 1 Landing Page task.
+          </p>
+
+          <div class="proj-tags">
+            <span class="ptag">HTML5</span>
+            <span class="ptag">CSS3</span>
+            <span class="ptag">Landing Page</span>
+          </div>
+
+          <div class="proj-links">
+            <a
+              href="https://github.com/Miracle-colours/OIBSIP"
+              class="proj-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >⌥ GitHub</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section-->
+
+    <section id="contact" class="section">
+      <p class="section-eyebrow reveal">005 — Contact</p>
+      <h2 class="section-title reveal">Let's talk.</h2>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="contact-desc">
+            I'm a Computer Science student actively building my skills and
+            looking for internship opportunities, collaborations and feedback on
+            my work. Whether you're a fellow student, developer or recruiter,
+            I'd love to hear from you.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:coloursmunachi@gmail.com" class="c-link">
+              <div class="c-icon">✉</div>
+              <div>
+                <div class="c-label">Email</div>
+                <div class="c-val">coloursmunachi@gmail.com</div>
+              </div>
+            </a>
+
+            <a
+              href="https://github.com/Miracle-colours/"
+              class="c-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="c-icon">GH</div>
+              <div>
+                <div class="c-label">GitHub</div>
+                <div class="c-val">Miracle-Colours</div>
+              </div>
+            </a>
+
+            <a
+              href="https://x.com/quiet_coder19"
+              class="c-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="c-icon">X</div>
+              <div>
+                <div class="c-label">X / Twitter</div>
+                <div class="c-val">@quiet_coder19</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="form reveal">
+          <div>
+            <label class="form-label" for="name">Name</label>
+            <input
+              class="form-input"
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your name"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="form-label" for="email">Email</label>
+            <input
+              class="form-input"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Your email"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="form-label" for="message">Message</label>
+            <textarea
+              class="form-textarea"
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Your message"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">Send it →</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <span>© 2026 Elvis Colours. Built with HTML &amp; CSS.</span>
+      <!-- <span class="hi">// keep building.</span> -->
+    </footer>
+
+    <script src="myp.js"></script>
+  </body>
+</html>
