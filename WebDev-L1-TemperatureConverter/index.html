@@ -1,63 +1,182 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Temperature Converter</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main class="converter">
-      <h1>Temperature Converter</h1>
-      <p class="subtitle">
-        Convert temperatures between Celsius, Fahrenheit and Kelvin.
-      </p>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter — Celsius, Fahrenheit &amp; Kelvin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="converter-card" aria-labelledby="app-title" data-thermal="neutral">
+      <!-- Subtle thermal indicator accent bar -->
+      <div class="thermal-bar" aria-hidden="true"></div>
 
-      <form id="converter-form">
-        <div class="input-group">
-          <label for="temperature">Enter Temperature</label>
-          <input
-            type="number"
-            id="temperature"
-            placeholder="e.g. 25"
-            step="any"
-            required
-          />
+      <header class="card-header">
+        <div class="title-row">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" />
+            </svg>
+          </div>
+          <div>
+            <h1 id="app-title">Temperature Converter</h1>
+            <p class="subtitle">Convert precisely between Celsius, Fahrenheit, and Kelvin</p>
+          </div>
+        </div>
+      </header>
+
+      <form id="converter-form" class="converter-form" novalidate>
+        <!-- Temperature Value Input -->
+        <div class="form-group">
+          <div class="label-row">
+            <label for="temp-input" class="field-label">Temperature Value</label>
+            <span class="unit-hint" id="absolute-zero-hint">Min: &minus;273.15 &deg;C</span>
+          </div>
+
+          <div class="input-wrapper" id="input-wrapper">
+            <input
+              type="text"
+              id="temp-input"
+              name="temperature"
+              inputmode="decimal"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="e.g. 25 or -40"
+              aria-describedby="input-error absolute-zero-hint"
+              aria-invalid="false"
+            />
+            <span class="input-unit-badge" id="input-unit-badge" aria-hidden="true">&deg;C</span>
+          </div>
+
+          <!-- Real-time & submit validation feedback -->
+          <div
+            id="input-error"
+            class="error-message"
+            role="alert"
+            aria-live="assertive"
+            hidden
+          >
+            <svg class="error-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="8" x2="12" y2="12" />
+              <line x1="12" y1="16" x2="12.01" y2="16" />
+            </svg>
+            <span id="input-error-text"></span>
+          </div>
         </div>
 
-        <div class="input-group">
-          <label for="unit">Convert From</label>
-          <select id="unit">
-            <option value="celsius">Celsius (°C)</option>
-            <option value="fahrenheit">Fahrenheit (°F)</option>
-            <option value="kelvin">Kelvin (K)</option>
-          </select>
+        <!-- Input Unit Selector (Radio Buttons) -->
+        <fieldset class="form-group unit-fieldset">
+          <legend class="field-label">From Unit</legend>
+          <div class="segmented-control" role="radiogroup" aria-label="Input temperature unit">
+            <label class="segment-option">
+              <input type="radio" name="from-unit" value="C" checked />
+              <span class="segment-label">
+                <span class="segment-symbol">&deg;C</span>
+                <span class="segment-name">Celsius</span>
+              </span>
+            </label>
+            <label class="segment-option">
+              <input type="radio" name="from-unit" value="F" />
+              <span class="segment-label">
+                <span class="segment-symbol">&deg;F</span>
+                <span class="segment-name">Fahrenheit</span>
+              </span>
+            </label>
+            <label class="segment-option">
+              <input type="radio" name="from-unit" value="K" />
+              <span class="segment-label">
+                <span class="segment-symbol">K</span>
+                <span class="segment-name">Kelvin</span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Output Unit Selector & Auto-Convert Toggle -->
+        <div class="controls-row">
+          <div class="form-group output-select-group">
+            <label for="to-unit" class="field-label">To Unit</label>
+            <div class="select-wrapper">
+              <select id="to-unit" name="to-unit">
+                <option value="ALL" selected>All Units (Simultaneous)</option>
+                <option value="C">Celsius (&deg;C)</option>
+                <option value="F">Fahrenheit (&deg;F)</option>
+                <option value="K">Kelvin (K)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="auto-convert-group">
+            <label class="toggle-switch" for="auto-convert">
+              <input type="checkbox" id="auto-convert" />
+              <span class="toggle-track" aria-hidden="true">
+                <span class="toggle-thumb"></span>
+              </span>
+              <span class="toggle-text">Auto-convert</span>
+            </label>
+          </div>
         </div>
 
-        <button type="submit">Convert Temperature</button>
+        <!-- Action Buttons -->
+        <div class="actions-row">
+          <button type="submit" id="convert-btn" class="btn-primary">
+            <span>Convert</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </button>
+          <button type="button" id="clear-btn" class="btn-secondary">Clear</button>
+        </div>
+
+        <!-- Quick Benchmark Presets -->
+        <div class="presets-row" aria-label="Quick temperature presets">
+          <span class="presets-label">Try:</span>
+          <button type="button" class="preset-chip" data-value="0" data-unit="C">0 &deg;C</button>
+          <button type="button" class="preset-chip" data-value="37" data-unit="C">37 &deg;C</button>
+          <button type="button" class="preset-chip" data-value="100" data-unit="C">100 &deg;C</button>
+          <button type="button" class="preset-chip" data-value="-40" data-unit="F">&minus;40 &deg;F</button>
+          <button type="button" class="preset-chip" data-value="-273.15" data-unit="C">0 K</button>
+        </div>
       </form>
 
-      <p id="error-message" role="alert"></p>
-
-      <section id="results" aria-live="polite">
-        <h2>Converted Results</h2>
-        <div class="result-item">
-          <span>Celsius</span>
-          <strong id="celsius-result">-- °C</strong>
+      <!-- Result Display Area -->
+      <section
+        id="results-section"
+        class="results-section"
+        aria-live="polite"
+        aria-label="Conversion results"
+      >
+        <div class="results-empty" id="results-empty">
+          <p>Enter a temperature and click <strong>Convert</strong> to view the results.</p>
         </div>
 
-        <div class="result-item">
-          <span>Fahrenheit</span>
-          <strong id="fahrenheit-result">-- °F</strong>
-        </div>
+        <div class="results-content" id="results-content" hidden>
+          <div class="results-header">
+            <span class="results-title" id="results-summary">Converted Values</span>
+            <span class="thermal-badge" id="thermal-badge"></span>
+          </div>
 
-        <div class="result-item">
-          <span>Kelvin</span>
-          <strong id="kelvin-result">-- K</strong>
+          <div class="results-grid" id="results-grid">
+            <!-- Populated dynamically by script.js -->
+          </div>
         </div>
       </section>
-    </main>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <footer class="page-footer">
+      <p>Absolute zero limits: &minus;273.15 &deg;C &middot; &minus;459.67 &deg;F &middot; 0 K</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
 </html>
