@@ -21,7 +21,7 @@ body {
   padding: 14px 7%;
   position: sticky;
   top: 0;
-  z-index: 1000;
+  z-index: 500;
   background-color: #fffaf4;
   border-bottom: 1px solid #fffaf4;
 }
