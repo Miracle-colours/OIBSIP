@@ -38,9 +38,21 @@ WebDev-L1-LandingPage/
 
 ## How to Run the Project
 
-1. Download or clone the OIBSIP repository.
-2. Open the `WebDev-L1-LandingPage` folder.
-3. Open `index.html` in a web browser.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Miracle-colours/OIBSIP.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd LandingPage
+```
+
+### 3. Run the application
+
+Open `index.html` in your browser, or use the Live Server extension in Visual Studio Code.
 
 ## Note
 

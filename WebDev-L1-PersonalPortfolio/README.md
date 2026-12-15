@@ -54,6 +54,18 @@ A bakery landing page built with HTML and CSS to showcase products and provide b
 
 ## How to Run the Project
 
-1. Download or clone the OIBSIP repository.
-2. Open the `WebDev-L1-PersonalPortfolio` folder.
-3. Open `index.html` in a web browser.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Miracle-colours/OIBSIP.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd PersonalPortfolio
+```
+
+### 3. Run the application
+
+Open `index.html` in your browser, or use the Live Server extension in Visual Studio Code.
